@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Tracker | Daily Meal Log</title>
+    <meta name="description" content="A beautiful and intuitive daily mess meal tracker for breakfast, lunch, and dinner.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <span class="material-icons logo-icon">restaurant_menu</span>
+                <h1>Mess Tracker</h1>
+            </div>
+            <div class="date-display" id="dateDisplay"></div>
+        </header>
+
+        <main>
+            <section class="glass-card today-section">
+                <h2 id="sectionTitle">Today's Meals</h2>
+                <p class="subtitle">Mark what you've eaten</p>
+                <div class="meal-toggles" id="todayToggles">
+                    <button class="meal-btn" data-meal="breakfast">
+                        <span class="material-icons">free_breakfast</span>
+                        <span>Breakfast</span>
+                        <div class="check-indicator"><span class="material-icons">check</span></div>
+                    </button>
+                    <button class="meal-btn" data-meal="lunch">
+                        <span class="material-icons">lunch_dining</span>
+                        <span>Lunch</span>
+                        <div class="check-indicator"><span class="material-icons">check</span></div>
+                    </button>
+                    <button class="meal-btn" data-meal="dinner">
+                        <span class="material-icons">dinner_dining</span>
+                        <span>Dinner</span>
+                        <div class="check-indicator"><span class="material-icons">check</span></div>
+                    </button>
+                </div>
+            </section>
+
+            <section class="glass-card summary-section">
+                <div class="summary-header">
+                    <h2>Monthly Overview</h2>
+                    <select id="monthSelector" class="glass-select"></select>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card" data-type="breakfast">
+                        <span class="material-icons">free_breakfast</span>
+                        <div class="stat-info">
+                            <h3>Breakfast</h3>
+                            <p class="stat-value" id="count-breakfast">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card" data-type="lunch">
+                        <span class="material-icons">lunch_dining</span>
+                        <div class="stat-info">
+                            <h3>Lunch</h3>
+                            <p class="stat-value" id="count-lunch">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card" data-type="dinner">
+                        <span class="material-icons">dinner_dining</span>
+                        <div class="stat-info">
+                            <h3>Dinner</h3>
+                            <p class="stat-value" id="count-dinner">0</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="glass-card calendar-section">
+                <h2>History</h2>
+                <div class="calendar-grid" id="calendarGrid">
+                    <!-- JS generated calendar days -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
