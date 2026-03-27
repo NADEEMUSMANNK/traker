@@ -16,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const countBreakfast = document.getElementById('count-breakfast');
     const countLunch = document.getElementById('count-lunch');
     const countDinner = document.getElementById('count-dinner');
+    const totalCost = document.getElementById('total-cost');
     const calendarGrid = document.getElementById('calendarGrid');
 
     // Utility: Format Date string (YYYY-MM-DD)
@@ -147,9 +148,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
+        const calculatedCost = (b * 30) + (l * 40) + (d * 30);
+
         animateValue(countBreakfast, parseInt(countBreakfast.textContent) || 0, b, 500);
         animateValue(countLunch, parseInt(countLunch.textContent) || 0, l, 500);
         animateValue(countDinner, parseInt(countDinner.textContent) || 0, d, 500);
+        animateValue(totalCost, parseInt(totalCost.textContent) || 0, calculatedCost, 500);
     };
 
     const animateValue = (obj, start, end, duration) => {

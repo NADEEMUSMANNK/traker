@@ -103,6 +103,7 @@ header {
     font-size: 2.5rem;
     background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -320,6 +321,37 @@ h2 {
 .stat-value {
     font-size: 2rem;
     font-weight: 700;
+}
+
+.total-cost-card {
+    margin-top: 1.5rem;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(129, 140, 248, 0.1));
+    border: 1px solid var(--accent-1);
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.1);
+}
+
+.cost-info h3 {
+    font-size: 1rem;
+    color: var(--text-main);
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+}
+
+.cost-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent-1);
+}
+
+.cost-icon {
+    font-size: 3rem;
+    color: var(--accent-2);
+    opacity: 0.8;
 }
 
 /* Calendar View */
